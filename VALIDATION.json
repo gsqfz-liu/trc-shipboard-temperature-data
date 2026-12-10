@@ -1,0 +1,16 @@
+{
+  "verified_manifest_entries": 12,
+  "events": {
+    "block1": 65,
+    "block2": 135,
+    "block3": 183
+  },
+  "original_archive_sha256": "2c535b0c060848d2c2a5baaf41e7d44330ca3cd92b439c93308516b495a175e0",
+  "identical_to_original": [
+    "all NPZ files",
+    "block manifests",
+    "normalizers",
+    "prepared_data_manifest.json",
+    "data_dictionary.json"
+  ]
+}

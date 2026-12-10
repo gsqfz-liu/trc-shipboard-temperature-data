@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite this version and credit the data provider when using the measurements."
+title: "trc-shipboard-temperature-data"
+type: dataset
+version: "1.0.1"
+authors:
+  - name: "TRC research team"
+license: CC-BY-4.0

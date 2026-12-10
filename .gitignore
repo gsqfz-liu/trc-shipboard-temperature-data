@@ -1,0 +1,5 @@
+*.npz
+*.zip
+*.xlsx
+*.csv
+.env

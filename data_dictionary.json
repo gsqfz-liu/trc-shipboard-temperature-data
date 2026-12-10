@@ -1,0 +1,33 @@
+{
+  "features_in_order": [
+    "Me1Nms",
+    "Ps",
+    "Me1Main_brg_lo_in_temp",
+    "Dm_mean",
+    "Trim",
+    "Me1Main_brg_lo_in_press_bk1",
+    "Me1Csw_line_temp",
+    "SwPump_Count",
+    "Vg",
+    "Me1Axial_vib",
+    "MainBrgTemp_Mean",
+    "MainBrgTemp_Std",
+    "SternBrgTemp_Mean",
+    "Me1intermed_shaft_brg_temp",
+    "Me1Air_temp",
+    "Me1Air_humid",
+    "Me1Thrust_bearing_pad_temp"
+  ],
+  "values": "float32 [rows,17]; original processed measurement scale, NOT min-max values; target last; NaN retained",
+  "anchors": "eligible forecast-origin row indices, zero-based and local to each split",
+  "segments": "contiguous-segment labels; never create windows across segments or split boundaries",
+  "amplitude": "max absolute temperature departure from origin in following 60 positions, Celsius",
+  "timestamps": "int64 elapsed nanoseconds from a shared undisclosed origin; do not interpret as a real Unix date",
+  "raw_start": "zero-based row offset in the original ordered source; no absolute date",
+  "normalizer": "unchanged training-only means/std (ddof=1) and Severe threshold; SwPump_Count uses (x-1)/2 in loader",
+  "history": 96,
+  "horizon": 60,
+  "overlap": "expanding training blocks overlap; these are not independent voyages",
+  "processing": "split-specific forward fill up to 3 rows within segments, derived sensor aggregation, frozen eligible-window rules; see code/prepare_data.py",
+  "units": "original experiment units retained; target and temperature channels are Celsius. See manuscript channel table for other engineering units; no new unit conversion performed."
+}
