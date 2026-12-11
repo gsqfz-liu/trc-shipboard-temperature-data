@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this processed shipboard dataset, please cite it using the metadata below and credit COSCO Shipping Energy Transportation Co., Ltd."
+title: "Processed shipboard thrust-bearing temperature and operating-condition data (TRC three-block release)"
+type: dataset
+version: "1.0.0"
+license: "CC-BY-4.0"
+url: "https://github.com/gsqfz-liu/trc-shipboard-temperature-data/releases/tag/v1.0.0"
+authors:
+  - family-names: "Zhang"
+    given-names: "Meng"
+  - family-names: "Liu"
+    given-names: "Dong"
+  - family-names: "Liu"
+    given-names: "Jilong"
+  - family-names: "Cui"
+    given-names: "Tong"
+  - family-names: "Ren"
+    given-names: "Yan"

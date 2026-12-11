@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.npz
+*.zip
+*.csv
+*.xlsx
+csv_export/
